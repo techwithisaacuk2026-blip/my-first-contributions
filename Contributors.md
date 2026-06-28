@@ -1,4 +1,5 @@
 # Contributors
+- [Kazibwe Isaac](https://github.com/techwithisaacuk2026-blip)
 - [Harshita](https://github.com/Hershita-debug)
 - [Manya Parikh](https://github.com/Manya2302)
 - [Love Chauhan](https://github.com/chauhanlove271)
